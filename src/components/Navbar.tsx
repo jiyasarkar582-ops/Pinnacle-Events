@@ -197,7 +197,7 @@ export default function Navbar() {
               </div>
             )}
 
-            {/* Desktop Navigation Menu (With Dropdowns) */}}
+            {/* Desktop Navigation Menu (With Dropdowns) */}
             <nav className="hidden md:flex items-center gap-2">
               {/* Features Dropdown */}
               <div className="relative group py-4">
